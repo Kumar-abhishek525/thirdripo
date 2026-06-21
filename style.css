@@ -1,0 +1,113 @@
+/* h1{
+    background-color: blueviolet;
+    color: red;
+}
+p{
+    color :green;
+}
+body{
+    background-color:chartreuse;
+}
+button{
+    background-color:blue;
+    color:thistle
+}
+.heading{
+    color:darkmagenta
+} */
+ /* .box{
+    height:100px;
+    width:100px;
+    background-color:cadetblue;
+    border:2px soiide black;
+    margin:5px;
+    text-align:center;
+
+ } */
+  /* #box{
+    height :300px;
+    width :100px;
+    background-color:blue;
+    border : 2px solid black;
+    color:white;
+  } */
+   /* div{
+    height:200px;
+    width:200px;
+    background-color:coral;
+    color:white;
+    border:2px solid black;
+   } */
+    /* .dark{
+        background-color:black;
+        color:white;
+    }
+    .white{
+        background-color:white;
+        color:black;
+    } */
+     /* *{
+        margin:0;
+        padding:o;
+     }
+     body{
+        background-color:sandybrown;
+        text-align:center;
+     }
+
+     .container{
+        height: 70vmin;
+         display:flex;
+        justify-content:center;
+        align-items:center;
+    
+     }
+
+     .game{
+        height:  60vmin;
+        width: 60vmin;
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        align-items:center;
+        gap:1.5vmin;
+
+
+     }
+
+     #box{
+        height: 18vmin;
+        width:  18vmin;
+        border:2px solid black;
+        border-radius:10%;
+        border:none;
+        font-size:10vmin;
+        background-color:darkslateblue
+     }
+     #reset {
+                height:50px;
+        width:100px;
+        font-size:15px;
+        border:none;
+        border-radius:20%;
+        color:white;;
+        background-color:black;
+     }
+     #newgame{
+         height:50px;
+        width:100px;
+        font-size:15px;
+        border:none;
+        border-radius:20%;
+        color:white;;
+        background-color:black;
+
+     }
+     p{
+        color:white;
+        font-size:8vmin;
+
+     }
+     .hide{
+        display:none;
+     } */
